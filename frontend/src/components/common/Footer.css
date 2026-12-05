@@ -1,0 +1,171 @@
+/* Official LearnQoch Light Footer (elementor-15151) */
+.lq-footer-wrap {
+  background-color: #ffffff;
+  border-top: 3px solid #2061c1;
+  color: #3b4246;
+  margin-top: auto;
+}
+
+.lq-footer-main {
+  padding-block: 48px;
+}
+
+.lq-footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr 1.25fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.lq-footer-logo {
+  width: 220px;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.lq-footer-bio {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  line-height: 1.68;
+  color: #3b4246;
+  margin: 0;
+}
+
+.lq-footer-heading {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #3b4246;
+  margin-bottom: 14px;
+}
+
+.lq-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.lq-footer-links a {
+  font-family: var(--font-nav);
+  font-size: 15px;
+  font-weight: 600;
+  color: #3b4246;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.lq-footer-links a:hover {
+  color: #2061c1;
+}
+
+.lq-footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  color: #000000;
+}
+
+.lq-footer-contact-list a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lq-footer-contact-list a:hover {
+  color: #2061c1;
+  text-decoration: underline;
+}
+
+.lq-footer-associates {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.lq-footer-assoc-pill {
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  border-radius: 6px;
+  padding: 7px 10px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  color: #01398a;
+}
+
+.lq-footer-stores {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lq-footer-stores img {
+  width: 156px;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Blue Bottom Copyright Bar (#2061C1) */
+.lq-footer-bottom-bar {
+  background-color: #2061c1;
+  color: #ffffff;
+  padding-block: 14px;
+}
+
+.lq-footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.lq-footer-copyright {
+  font-family: var(--font-nav);
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+}
+
+.lq-footer-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lq-footer-social-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: var(--font-nav);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.lq-footer-social-link:hover {
+  background: #ffffff;
+  color: #2061c1;
+}
+
+@media (max-width: 960px) {
+  .lq-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .lq-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
