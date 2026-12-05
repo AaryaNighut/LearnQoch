@@ -1,0 +1,228 @@
+/* Simple Static Styles for Digital Marketing (https://learnqoch.com/digital-marketing/) */
+
+.dm-hero-section {
+  background-color: #ffffff;
+  padding: 40px 0 46px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dm-hero-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.dm-tag {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.dm-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 14px;
+}
+
+.dm-trust-box {
+  display: inline-block;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #000000;
+}
+
+.dm-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.dm-hero-points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dm-hero-point {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.dm-hero-point h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.dm-hero-point p {
+  font-size: 14px;
+  color: #3b4246;
+  margin: 0;
+}
+
+.dm-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.dm-center-cta {
+  text-align: center;
+  margin-top: 28px;
+}
+
+/* Digital Marketing Model Section */
+.dm-section {
+  background-color: #ffffff;
+  padding: 44px 0;
+}
+
+.dm-section--gray {
+  background-color: #f3f3f3;
+}
+
+.dm-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.dm-section-title span {
+  color: #2061c1;
+}
+
+.dm-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dm-step-item {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dm-step-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #2061c1;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dm-step-label {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+/* Benefits 4-Card Grid */
+.dm-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.dm-benefit-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.dm-benefit-card h3 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.dm-benefit-card p {
+  font-size: 14px;
+  color: #000000;
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Strategy Image Banner */
+.dm-strategy-img {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Final CTA */
+.dm-final-cta {
+  background-color: #ffffff;
+  padding: 40px 0 52px;
+  text-align: center;
+}
+
+.dm-final-cta h2 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.dm-final-cta p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.dm-final-cta p span {
+  color: #2061c1;
+}
+
+@media (max-width: 1024px) {
+  .dm-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .dm-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dm-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}

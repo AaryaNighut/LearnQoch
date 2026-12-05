@@ -1,0 +1,222 @@
+/* Simple Static Styles for Website Management (https://learnqoch.com/website-management/) */
+
+.wm-hero-section {
+  background-color: #ffffff;
+  padding: 40px 0 46px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.wm-hero-header {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto 30px;
+}
+
+.wm-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3.2vw, 34px);
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.wm-hero-title span {
+  color: #2061c1;
+}
+
+.wm-hero-subtitle {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 500;
+  color: #3b4246;
+  margin: 0;
+}
+
+.wm-hero-subtitle span {
+  color: #2061c1;
+  font-weight: 600;
+}
+
+.wm-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.wm-points-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wm-point-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 15px 18px;
+}
+
+.wm-point-card h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.wm-point-card p {
+  font-size: 14px;
+  color: #3b4246;
+  margin: 0;
+}
+
+.wm-hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.wm-center-cta {
+  text-align: center;
+  margin-top: 28px;
+}
+
+/* Modules Section */
+.wm-section {
+  background-color: #ffffff;
+  padding: 44px 0;
+}
+
+.wm-section--gray {
+  background-color: #f3f3f3;
+}
+
+.wm-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.wm-section-title span {
+  color: #2061c1;
+}
+
+.wm-modules-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.wm-module-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px 16px;
+}
+
+.wm-module-card h3 {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 10px;
+}
+
+.wm-module-card ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 14px;
+  color: #000000;
+  line-height: 1.65;
+}
+
+/* Benefits Grid */
+.wm-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.wm-benefit-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.wm-benefit-card h3 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.wm-benefit-card p {
+  font-size: 15px;
+  color: #000000;
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Final CTA */
+.wm-final-cta {
+  background-color: #ffffff;
+  padding: 44px 0 52px;
+  text-align: center;
+}
+
+.wm-final-cta h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.wm-final-cta p {
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2.4vw, 28px);
+  font-weight: 600;
+  font-style: italic;
+  color: #7b7b7b;
+  margin-bottom: 24px;
+}
+
+.wm-final-cta p span {
+  color: #2061c1;
+}
+
+.wm-final-banner-img {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 0 auto 28px;
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .wm-modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .wm-two-col,
+  .wm-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .wm-modules-grid {
+    grid-template-columns: 1fr;
+  }
+}

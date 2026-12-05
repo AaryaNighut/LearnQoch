@@ -1,0 +1,240 @@
+/* Simple Static Styles for Coding Page (https://learnqoch.com/coding/) */
+
+.coding-hero-section {
+  background-color: #f8fafc;
+  padding: 36px 0 48px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.coding-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.coding-assoc-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.coding-assoc-label {
+  font-family: var(--font-accent);
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  margin-right: 6px;
+}
+
+.coding-assoc-pill {
+  padding: 6px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  color: #01398a;
+}
+
+.coding-trust-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #000000;
+}
+
+.coding-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.coding-hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.coding-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.coding-hero-subtitle {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.coding-hero-desc {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  color: #3b4246;
+  margin-bottom: 24px;
+}
+
+/* 3 Pillar Cards */
+.coding-pillars-section {
+  background-color: #ffffff;
+  padding: 36px 0 20px;
+}
+
+.coding-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.coding-pillar-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.coding-pillar-card h3 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.coding-pillar-card p {
+  font-size: 15px;
+  color: #3b4246;
+  margin: 0;
+}
+
+.coding-center-cta {
+  padding: 24px 0 36px;
+  text-align: center;
+}
+
+/* Benefits Section */
+.coding-benefits-section {
+  background-color: #f3f3f3;
+  padding: 44px 0 24px;
+}
+
+.coding-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.coding-benefit-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.coding-benefit-card h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.coding-benefit-card p {
+  font-size: 14px;
+  color: #000000;
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Progression Section */
+.coding-progression-section {
+  background-color: #ffffff;
+  padding: 44px 0;
+}
+
+.coding-progression-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.coding-progression-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Tech Partner Section */
+.coding-partner-section {
+  background-color: #f3f3f3;
+  padding: 44px 0;
+}
+
+.coding-partner-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.coding-partner-card img {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.coding-partner-card p {
+  font-size: 15px;
+  color: #000000;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.coding-highlight-strip {
+  margin-top: 22px;
+  background-color: #2061c1;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.coding-final-cta {
+  background-color: #ffffff;
+  padding: 40px 0 48px;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .coding-hero-grid,
+  .coding-three-grid,
+  .coding-progression-grid {
+    grid-template-columns: 1fr;
+  }
+}

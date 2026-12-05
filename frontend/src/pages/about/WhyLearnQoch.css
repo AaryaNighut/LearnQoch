@@ -1,0 +1,249 @@
+/* Simple Official Styles for Why LearnQoch (https://learnqoch.com/why-learnqoch/) */
+
+/* Section 1: Hero Banner + 8 Solution Pillars */
+.why-hero-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('/images/why-hero-bg.jpg');
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 56px 0;
+  color: #ffffff;
+}
+
+.why-hero-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.why-hero-title {
+  font-family: var(--font-utility);
+  font-size: 40px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.why-hero-tagline {
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.why-hero-subtitle {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0;
+}
+
+.why-modules-box {
+  background: #ffffff;
+  color: #000000;
+  border-radius: 10px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.why-module-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.why-module-item h3 {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 4px;
+}
+
+.why-module-item p {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #000000;
+  margin: 0;
+}
+
+/* Section 2: 4 Key Highlights */
+.why-highlights-section {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.88),
+      rgba(255, 255, 255, 0.88)
+    ),
+    url('/images/why-section2-bg.jpg');
+  background-position: center;
+  background-size: cover;
+  padding: 36px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.why-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.why-highlight-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.why-highlight-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #2061c1;
+  color: #ffffff;
+  display: inline-grid;
+  place-items: center;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.why-highlight-card p {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0;
+}
+
+/* Section 3: 6 Feature Cards */
+.why-features-section {
+  background-color: #ffffff;
+  padding: 44px 0;
+}
+
+.why-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.why-feature-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #2061c1;
+  box-shadow: 6px 6px 10px 0px rgba(160, 160, 160, 0.25);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.why-feature-card img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.why-feature-card h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 600;
+  color: #2061c1;
+  margin: 0;
+}
+
+.why-feature-card p {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* Sections 4 & 5: Simple CTA Strip */
+.why-cta-band {
+  background-color: #f3f3f3;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.why-cta-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Section 6: Contact Map & 4 Cards */
+.why-contact-band {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.78),
+      rgba(255, 255, 255, 0.78)
+    ),
+    url('/images/contact-map.png');
+  background-size: cover;
+  background-position: center;
+  padding: 36px 0 48px;
+}
+
+.why-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.why-contact-card {
+  background-color: #f0f6ff;
+  padding: 22px 16px;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.why-contact-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.why-contact-card span {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  word-break: break-word;
+}
+
+@media (max-width: 960px) {
+  .why-hero-grid,
+  .why-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-highlights-grid,
+  .why-contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .why-modules-box,
+  .why-highlights-grid,
+  .why-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

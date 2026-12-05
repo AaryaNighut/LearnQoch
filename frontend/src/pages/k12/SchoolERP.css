@@ -1,0 +1,264 @@
+/* Simple Static Styles for School ERP Software (https://learnqoch.com/school-erp-software/) */
+
+.serp-hero-section {
+  background-color: #ffffff;
+  padding: 40px 0 46px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.serp-hero-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.serp-tag {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 8px;
+}
+
+.serp-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.serp-hero-title span {
+  color: #2061c1;
+}
+
+.serp-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.serp-hero-points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.serp-hero-point {
+  background: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.serp-hero-point h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.serp-hero-point p {
+  font-size: 14px;
+  color: #3b4246;
+  margin: 0;
+}
+
+.serp-hero-visual {
+  text-align: center;
+}
+
+.serp-hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.serp-hero-caption {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+.serp-hero-caption span {
+  color: #2061c1;
+}
+
+/* Modules Section */
+.serp-modules-section {
+  background-color: #f3f3f3;
+  padding: 44px 0;
+}
+
+.serp-section-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.serp-section-heading span {
+  color: #2061c1;
+}
+
+.serp-modules-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.serp-module-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.serp-module-card h3 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 10px;
+}
+
+.serp-module-toggle summary {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: #0068ff;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.serp-module-card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #000000;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.serp-reporting-box {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 26px;
+}
+
+.serp-reporting-box h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.serp-reporting-box p {
+  font-size: 15px;
+  color: #000000;
+  margin: 0;
+}
+
+.serp-center-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Benefits Section */
+.serp-benefits-section {
+  background-color: #ffffff;
+  padding: 44px 0;
+}
+
+.serp-benefits-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.serp-benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.serp-benefit-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: #000000;
+}
+
+.serp-benefits-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Final CTA Sections */
+.serp-trial-strip {
+  background-color: #f3f3f3;
+  padding: 28px 0;
+  text-align: center;
+}
+
+.serp-final-cta {
+  background-color: #ffffff;
+  padding: 44px 0 52px;
+  text-align: center;
+}
+
+.serp-final-cta h2 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.serp-final-cta p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.serp-final-cta p span {
+  color: #2061c1;
+}
+
+@media (max-width: 1024px) {
+  .serp-modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .serp-hero-grid,
+  .serp-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .serp-modules-grid {
+    grid-template-columns: 1fr;
+  }
+}
