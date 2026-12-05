@@ -1,121 +1,115 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+// Home
+import Home from './pages/home/Home'
+
+// About
+import VisionMission from './pages/about/VisionMission'
+import WhyLearnQoch from './pages/about/WhyLearnQoch'
+import LeadershipTeam from './pages/about/LeadershipTeam'
+
+// Lead Generation
+import TryForFree from './pages/lead-generation/TryForFree'
+import ScheduleDemo from './pages/lead-generation/ScheduleDemo'
+import DownloadBrochure from './pages/lead-generation/DownloadBrochure'
+
+// K-12
+import K12 from './pages/k12/K12'
+import LMS from './pages/k12/LMS'
+import SchoolERP from './pages/k12/SchoolERP'
+import Coding from './pages/k12/Coding'
+import CareerAssessment from './pages/k12/CareerAssessment'
+import DigitalMarketing from './pages/k12/DigitalMarketing'
+import WebsiteManagement from './pages/k12/WebsiteManagement'
+
+// Higher Education
+import HigherEducation from './pages/higher-education/HigherEducation'
+import HigherEducationERP from './pages/higher-education/HigherEducationERP'
+import ExamManagement from './pages/higher-education/ExamManagement'
+import OutcomeBasedEducation from './pages/higher-education/OutcomeBasedEducation'
+import NAACAccreditation from './pages/higher-education/NAACAccreditation'
+import SkillDevelopment from './pages/higher-education/SkillDevelopment'
+import AdmissionManagement from './pages/higher-education/AdmissionManagement'
+import DigitalAccreditation from './pages/higher-education/DigitalAccreditation'
+import HostelManagement from './pages/higher-education/HostelManagement'
+
+// Blog
+import Blogs from './pages/blog/Blogs'
+import BlogCategory from './pages/blog/BlogCategory'
+
+// Support
+import Support from './pages/support/Support'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <BrowserRouter>
+      <Routes>
+        {/* Home */}
+        <Route path="/" element={<Home />} />
 
-      <div className="ticks"></div>
+        {/* About */}
+        <Route path="/vision-and-mission/" element={<VisionMission />} />
+        <Route path="/why-learnqoch/" element={<WhyLearnQoch />} />
+        <Route path="/leadership-team/" element={<LeadershipTeam />} />
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        {/* Lead Generation */}
+        <Route path="/try-for-free/" element={<TryForFree />} />
+        <Route path="/schedule-a-demo/" element={<ScheduleDemo />} />
+        <Route path="/download-brochure/" element={<DownloadBrochure />} />
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+        {/* K-12 */}
+        <Route path="/k-12/" element={<K12 />} />
+        <Route path="/lms/" element={<LMS />} />
+        <Route path="/school-erp-software/" element={<SchoolERP />} />
+        <Route path="/coding/" element={<Coding />} />
+        <Route path="/career-assessment/" element={<CareerAssessment />} />
+        <Route path="/digital-marketing/" element={<DigitalMarketing />} />
+        <Route path="/website-management/" element={<WebsiteManagement />} />
+
+        {/* Higher Education */}
+        <Route
+          path="/higher-educational-institutions-hei/"
+          element={<HigherEducation />}
+        />
+        <Route
+          path="/higher-education-erp-software/"
+          element={<HigherEducationERP />}
+        />
+        <Route path="/exam-manegment/" element={<ExamManagement />} />
+        <Route
+          path="/outcome-based-education/"
+          element={<OutcomeBasedEducation />}
+        />
+        <Route
+          path="/naac-accreditation-software/"
+          element={<NAACAccreditation />}
+        />
+        <Route path="/skill-development/" element={<SkillDevelopment />} />
+        <Route
+          path="/admission-management/"
+          element={<AdmissionManagement />}
+        />
+        <Route
+          path="/digital-accreditation-management-software/"
+          element={<DigitalAccreditation />}
+        />
+        <Route
+          path="/best-hostel-management-software-for-colleges/"
+          element={<HostelManagement />}
+        />
+
+        {/* Blog */}
+        <Route path="/blogs/" element={<Blogs />} />
+        <Route
+          path="/category/learning-management-system-lms/"
+          element={<BlogCategory />}
+        />
+
+        {/* Support */}
+        <Route path="/support/" element={<Support />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
