@@ -1,14 +1,19 @@
 import { Link, useParams } from 'react-router-dom'
 import Container from '../../components/common/Container'
+import { useCmsContent } from '../../hooks/useCmsContent'
+import { getBlogPosts, getBlogTopics } from '../../services/cms/cmsClient'
 import { BLOG_ARTICLES, BLOG_TOPICS } from './blogData'
 import './Blogs.css'
 
 function BlogCategory() {
   const { slug } = useParams()
-  const topic = BLOG_TOPICS.find((t) => t.slug === slug)
+  const articles = useCmsContent(getBlogPosts, BLOG_ARTICLES, `cat-posts-${slug || 'all'}`)
+  const topics = useCmsContent(getBlogTopics, BLOG_TOPICS, 'cat-topics')
+
+  const topic = topics.find((t) => t.slug === slug)
   const posts = topic
-    ? BLOG_ARTICLES.filter((a) => a.categories.includes(topic.slug))
-    : BLOG_ARTICLES
+    ? articles.filter((a) => (a.categories || []).includes(topic.slug))
+    : articles
 
   return (
     <main className="blogs-page">
@@ -31,7 +36,12 @@ function BlogCategory() {
                 <article key={post.slug} className="blogs-row">
                   <div className="blogs-row-thumb">
                     <Link to={`/${post.slug}/`}>
-                      <img src={post.image} alt={post.title} />
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </Link>
                   </div>
 

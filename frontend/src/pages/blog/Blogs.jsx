@@ -1,12 +1,17 @@
 import { Link } from 'react-router-dom'
 import Container from '../../components/common/Container'
+import { useCmsContent } from '../../hooks/useCmsContent'
+import { getBlogPosts, getBlogTopics } from '../../services/cms/cmsClient'
 import { BLOG_ARTICLES, BLOG_TOPICS } from './blogData'
 import './Blogs.css'
 
-const FEATURED_POSTS = BLOG_ARTICLES.slice(0, 2)
-const BLOG_POSTS = BLOG_ARTICLES.slice(2)
-
 function Blogs() {
+  const articles = useCmsContent(getBlogPosts, BLOG_ARTICLES, 'blog-list')
+  const topics = useCmsContent(getBlogTopics, BLOG_TOPICS, 'blog-topics')
+
+  const featuredPosts = articles.slice(0, 2)
+  const blogPosts = articles.slice(2)
+
   return (
     <main className="blogs-page">
       <section className="blogs-hero">
@@ -14,10 +19,14 @@ function Blogs() {
           <h1 className="blogs-heading">Blogs</h1>
 
           <div className="blogs-top-grid">
-            {FEATURED_POSTS.map((post) => (
+            {featuredPosts.map((post) => (
               <article key={post.slug} className="blogs-top-card">
                 <Link to={`/${post.slug}/`}>
-                  <img src={post.image} alt={post.title} />
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    decoding="async"
+                  />
                 </Link>
                 <h2 className="blogs-top-title">
                   <Link to={`/${post.slug}/`}>{post.title}</Link>
@@ -31,11 +40,16 @@ function Blogs() {
       <section className="blogs-list-section">
         <Container>
           <div className="blogs-list">
-            {BLOG_POSTS.map((post) => (
+            {blogPosts.map((post) => (
               <article key={post.slug} className="blogs-row">
                 <div className="blogs-row-thumb">
                   <Link to={`/${post.slug}/`}>
-                    <img src={post.image} alt={post.title} />
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </Link>
                 </div>
 
@@ -64,7 +78,7 @@ function Blogs() {
           </div>
 
           <div className="blogs-topics-grid">
-            {BLOG_TOPICS.map((topic) => (
+            {topics.map((topic) => (
               <Link
                 key={topic.slug}
                 to={`/category/${topic.slug}/`}

@@ -1,11 +1,16 @@
+import { useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import Container from '../../components/common/Container'
+import { useCmsContent } from '../../hooks/useCmsContent'
+import { getBlogPostBySlug } from '../../services/cms/cmsClient'
 import { BLOG_ARTICLES } from './blogData'
 import './Blogs.css'
 
 function BlogPost({ slug }) {
-  const article =
+  const initialArticle =
     BLOG_ARTICLES.find((item) => item.slug === slug) || BLOG_ARTICLES[0]
+  const loadArticle = useCallback(() => getBlogPostBySlug(slug), [slug])
+  const article = useCmsContent(loadArticle, initialArticle, slug)
 
   return (
     <main className="blogs-page">
@@ -19,6 +24,7 @@ function BlogPost({ slug }) {
             src={article.image}
             alt={article.title}
             className="blog-article-banner"
+            decoding="async"
           />
 
           <p className="blogs-meta">
@@ -27,7 +33,7 @@ function BlogPost({ slug }) {
           <h1 className="blog-article-title">{article.title}</h1>
 
           <div className="blog-article-body">
-            {article.blocks.slice(2).map((block, index) => {
+            {(article.blocks || []).slice(2).map((block, index) => {
               if (block.text === article.title) return null
               if (block.tag === 'h1' || block.tag === 'h2' || block.tag === 'h3') {
                 return <h3 key={index}>{block.text}</h3>
