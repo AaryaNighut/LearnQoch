@@ -1,0 +1,323 @@
+/* Simple Static Styles for NAAC Accreditation Software (https://learnqoch.com/naac-accreditation-software/) */
+
+.naac-hero-section {
+  background-color: #f8fafc;
+  padding: 34px 0 46px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.naac-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.naac-assoc-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.naac-assoc-label {
+  font-family: var(--font-accent);
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+}
+
+.naac-assoc-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.naac-trust-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #000000;
+}
+
+.naac-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.naac-hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.naac-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3.2vw, 36px);
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.naac-hero-sub {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 500;
+  color: #3b4246;
+  margin-bottom: 8px;
+}
+
+.naac-hero-frameworks {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  color: #2061c1;
+  margin-bottom: 24px;
+}
+
+/* Sections */
+.naac-section {
+  background-color: #ffffff;
+  padding: 40px 0;
+}
+
+.naac-section--gray {
+  background-color: #f3f3f3;
+}
+
+.naac-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.naac-pill-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.naac-pill-card img {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.naac-pill-card p {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.naac-center-cta {
+  text-align: center;
+  margin-top: 26px;
+}
+
+/* 6 Pillars Strip */
+.naac-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.naac-focus-box {
+  background-color: #ffffff;
+  border: 1px solid #2061c1;
+  border-radius: 8px;
+  padding: 14px 10px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: #2061c1;
+}
+
+/* Framework Sections (NAAC, NBA, NIRF) */
+.naac-framework-heading {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  color: #2061c1;
+  margin-bottom: 18px;
+}
+
+.naac-criteria-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.naac-criteria-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.naac-try-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #0068ff;
+  text-decoration: none;
+}
+
+.naac-try-link:hover {
+  text-decoration: underline;
+}
+
+/* Benefits Grid */
+.naac-benefits-title {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.naac-benefit-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.naac-benefit-card h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 6px;
+}
+
+.naac-benefit-card p {
+  font-size: 14px;
+  color: #000000;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.naac-final-cta {
+  background-color: #ffffff;
+  padding: 44px 0 54px;
+  text-align: center;
+}
+
+.naac-customers-title {
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 28px;
+}
+
+.naac-carousel-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.naac-carousel-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  flex: 1;
+  align-items: center;
+}
+
+.naac-customer-logo {
+  width: 100%;
+  max-width: 165px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+}
+
+.naac-carousel-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.naac-carousel-arrow:hover {
+  color: #2061c1;
+}
+
+.naac-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 32px;
+}
+
+.naac-carousel-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: #d1d5db;
+  cursor: pointer;
+}
+
+.naac-carousel-dot.is-active {
+  background: #000000;
+}
+
+@media (max-width: 960px) {
+  .naac-carousel-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .naac-focus-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .naac-hero-grid,
+  .naac-three-grid,
+  .naac-criteria-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .naac-focus-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

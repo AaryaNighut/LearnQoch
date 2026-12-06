@@ -1,0 +1,249 @@
+/* Simple static styles matching https://learnqoch.com/blogs/ */
+.blogs-page {
+  background-color: #ffffff;
+  color: #3d3d3d;
+}
+
+.blogs-hero {
+  padding: 40px 0 20px;
+}
+
+.blogs-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: #033074;
+  margin: 0 0 28px;
+}
+
+.blogs-top-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-bottom: 42px;
+}
+
+.blogs-top-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.blogs-top-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.blogs-top-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+  padding: 18px 20px 20px;
+}
+
+.blogs-top-title a {
+  color: #033074;
+  text-decoration: none;
+}
+
+.blogs-top-title a:hover {
+  color: #2061c1;
+}
+
+/* Blog List Section */
+.blogs-list-section {
+  padding: 10px 0 48px;
+}
+
+.blogs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.blogs-row {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: center;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.blogs-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.blogs-row-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.blogs-row-title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.38;
+  margin: 0 0 8px;
+}
+
+.blogs-row-title a {
+  color: #033074;
+  text-decoration: none;
+}
+
+.blogs-row-title a:hover {
+  color: #2061c1;
+}
+
+.blogs-meta {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #2061c1;
+  margin: 0 0 10px;
+}
+
+.blogs-excerpt {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0;
+  white-space: pre-line;
+}
+
+/* Explore More Topics Section */
+.blogs-topics-section {
+  background-color: #f3f6fb;
+  padding: 52px 0 60px;
+}
+
+.blogs-topics-head {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.blogs-topics-head h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  color: #033074;
+  margin: 0 0 8px;
+}
+
+.blogs-topics-head p {
+  font-size: 15.5px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.blogs-topics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.blogs-topic-btn {
+  display: block;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #033074;
+  text-decoration: none;
+}
+
+.blogs-topic-btn:hover {
+  background-color: #2061c1;
+  border-color: #2061c1;
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .blogs-top-grid,
+  .blogs-topics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blogs-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .blogs-top-grid,
+  .blogs-topics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Single Blog Article & Category Pages */
+.blog-article-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 0 60px;
+}
+
+.blog-back-link {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2061c1;
+  text-decoration: none;
+  margin-bottom: 18px;
+}
+
+.blog-back-link:hover {
+  text-decoration: underline;
+}
+
+.blog-article-banner {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 22px;
+}
+
+.blog-article-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: #033074;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.blog-article-body h3,
+.blog-article-body h4 {
+  font-family: var(--font-heading);
+  color: #033074;
+  margin: 24px 0 10px;
+  font-size: 20px;
+}
+
+.blog-article-body p {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #3d3d3d;
+  margin: 0 0 14px;
+}
+
+.blog-article-body li {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #3d3d3d;
+  margin: 0 0 8px 20px;
+}
+

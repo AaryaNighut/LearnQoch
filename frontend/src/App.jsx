@@ -40,6 +40,7 @@ import SkillDevelopment from './pages/higher-education/SkillDevelopment'
 
 // Blog & Support
 import BlogCategory from './pages/blog/BlogCategory'
+import BlogPost from './pages/blog/BlogPost'
 import Blogs from './pages/blog/Blogs'
 import Support from './pages/support/Support'
 
@@ -59,6 +60,10 @@ function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/login/" element={<Login />} />
+        <Route
+          path="/admission-management/"
+          element={<AdmissionManagement />}
+        />
         <Route
           path="*"
           element={
@@ -106,10 +111,6 @@ function App() {
                 />
                 <Route path="/skill-development/" element={<SkillDevelopment />} />
                 <Route
-                  path="/admission-management/"
-                  element={<AdmissionManagement />}
-                />
-                <Route
                   path="/digital-accreditation-management-software/"
                   element={<DigitalAccreditation />}
                 />
@@ -123,6 +124,47 @@ function App() {
                 <Route
                   path="/category/learning-management-system-lms/"
                   element={<BlogCategory />}
+                />
+                <Route path="/category/:slug/" element={<BlogCategory />} />
+                <Route
+                  path="/digital-marketing-admission-crm-for-educational-institutions/"
+                  element={
+                    <BlogPost slug="digital-marketing-admission-crm-for-educational-institutions" />
+                  }
+                />
+                <Route
+                  path="/atkt-backlog-management-software/"
+                  element={<BlogPost slug="atkt-backlog-management-software" />}
+                />
+                <Route
+                  path="/calculate-co-attainment-direct-indirect-methods/"
+                  element={
+                    <BlogPost slug="calculate-co-attainment-direct-indirect-methods" />
+                  }
+                />
+                <Route
+                  path="/manage-timetables-daily-lectures-attendance/"
+                  element={
+                    <BlogPost slug="manage-timetables-daily-lectures-attendance" />
+                  }
+                />
+                <Route
+                  path="/institutional-timetable-planning-guide/"
+                  element={
+                    <BlogPost slug="institutional-timetable-planning-guide" />
+                  }
+                />
+                <Route
+                  path="/top-admission-crm-software-for-school-college-university/"
+                  element={
+                    <BlogPost slug="top-admission-crm-software-for-school-college-university" />
+                  }
+                />
+                <Route
+                  path="/ai-digital-marketing-educational-institutions/"
+                  element={
+                    <BlogPost slug="ai-digital-marketing-educational-institutions" />
+                  }
                 />
 
                 {/* Support */}

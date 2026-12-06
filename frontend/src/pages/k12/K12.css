@@ -1,0 +1,233 @@
+/* Simple static styles matching https://learnqoch.com/k-12/ */
+.k12-hero {
+  background-color: #ffffff;
+  padding: 28px 0 48px;
+}
+
+.k12-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #efefef;
+}
+
+.k12-assoc-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.k12-assoc-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #033074;
+}
+
+.k12-assoc-row img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.k12-trust-box {
+  font-size: 13px;
+  color: #3d3d3d;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+.k12-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  align-items: center;
+}
+
+.k12-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: #033074;
+  line-height: 1.2;
+  margin: 0 0 24px;
+}
+
+.k12-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.k12-section {
+  background-color: #ffffff;
+  padding: 56px 0;
+}
+
+.k12-section--gray {
+  background-color: #f3f6fb;
+}
+
+.k12-section-head {
+  text-align: center;
+  max-width: 920px;
+  margin: 0 auto 36px;
+}
+
+.k12-section-head h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: #033074;
+  margin: 0 0 14px;
+}
+
+.k12-section-head p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #3d3d3d;
+  margin: 0;
+}
+
+.k12-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 34px;
+}
+
+.k12-product-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 26px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #3d3d3d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.k12-product-card:hover {
+  border-color: #2061c1;
+}
+
+.k12-product-card img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+.k12-product-card h3 {
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  color: #033074;
+  margin: 0 0 8px;
+}
+
+.k12-product-card p {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #4b5563;
+  margin: 0;
+}
+
+.k12-center-cta {
+  text-align: center;
+}
+
+.k12-benefit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.k12-benefit-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  align-items: center;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.k12-benefit-text h3 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: #033074;
+  margin: 0 0 14px;
+}
+
+.k12-benefit-text ul {
+  margin: 0 0 20px;
+  padding-left: 20px;
+}
+
+.k12-benefit-text li {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #3d3d3d;
+  margin-bottom: 6px;
+}
+
+.k12-client-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-bottom: 34px;
+}
+
+.k12-video-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background-color: #000000;
+}
+
+.k12-video-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.k12-client-logo-box {
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.k12-client-logo-box img {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .k12-two-col,
+  .k12-benefit-row,
+  .k12-client-grid,
+  .k12-products-grid {
+    grid-template-columns: 1fr;
+  }
+}

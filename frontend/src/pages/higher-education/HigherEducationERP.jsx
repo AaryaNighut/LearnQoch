@@ -1,4 +1,3 @@
-git push origin main
 import { Link } from 'react-router-dom'
 import Container from '../../components/common/Container'
 import '../k12/SchoolERP.css'

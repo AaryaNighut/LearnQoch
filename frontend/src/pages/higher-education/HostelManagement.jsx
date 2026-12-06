@@ -1,7 +1,7 @@
-﻿import PagePlaceholder from '../../components/common/PagePlaceholder'
+import BlogPost from '../blog/BlogPost'
 
 function HostelManagement() {
-  return <PagePlaceholder title="Hostel Management" />
+  return <BlogPost slug="best-hostel-management-software-for-colleges" />
 }
 
 export default HostelManagement

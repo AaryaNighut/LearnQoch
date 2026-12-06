@@ -65,8 +65,11 @@ export const HEADER_NAV = [
       { label: 'Career Assessment', to: '/career-assessment/' },
       { label: 'Digital Marketing', to: '/digital-marketing/' },
       { label: 'Website Management', to: '/website-management/' },
-      { label: 'Admission CRM', to: '/admission-management/' },
     ],
+  },
+  {
+    label: 'Admission CRM',
+    to: '/admission-management/',
   },
   {
     label: 'Blogs',

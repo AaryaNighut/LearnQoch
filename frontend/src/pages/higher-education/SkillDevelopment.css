@@ -1,0 +1,315 @@
+/* Simple Static Styles for Skill Development (https://learnqoch.com/skill-development/) */
+
+.skd-hero-section {
+  background-color: #f8fafc;
+  padding: 34px 0 44px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.skd-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.skd-assoc-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.skd-assoc-label {
+  font-family: var(--font-accent);
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+}
+
+.skd-assoc-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.skd-trust-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #000000;
+}
+
+.skd-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.skd-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.skd-hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.3vw, 36px);
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.skd-hero-stack {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  color: #2061c1;
+  margin-bottom: 10px;
+}
+
+.skd-hero-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.skd-hero-future {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: #01398a;
+  margin-bottom: 22px;
+}
+
+.skd-section {
+  background-color: #ffffff;
+  padding: 40px 0;
+}
+
+.skd-section--gray {
+  background-color: #f3f3f3;
+}
+
+.skd-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.skd-subpill {
+  display: inline-block;
+  background-color: #2061c1;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+  margin: 10px auto 26px;
+}
+
+.skd-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skd-four-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.skd-two-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.skd-card {
+  background-color: #f0f6ff;
+  border: 1px solid #0068ff;
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.skd-card img {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.skd-card h3 {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.skd-card p {
+  font-size: 14px;
+  color: #3b4246;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.skd-white-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skd-white-card img {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.skd-white-card span {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.skd-recruiters-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.skd-recruiters-row img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.skd-center-cta {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* About Professional Certificate (Left text, Right 2 certificates) */
+.skd-cert-section {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 32px;
+  align-items: center;
+  text-align: left;
+  margin-top: 24px;
+}
+
+.skd-cert-section h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.6vw, 28px);
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.skd-cert-section p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #000000;
+  margin: 0;
+}
+
+.skd-certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.skd-certs-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.skd-happy-white-btn {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #e5e7eb;
+}
+
+.skd-happy-white-btn:hover {
+  background-color: var(--lq-yellow-hover);
+  color: #000000;
+}
+
+.skd-journey-img {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Native FAQ Accordion */
+.skd-faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skd-faq-item {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+
+.skd-faq-item summary {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  cursor: pointer;
+}
+
+.skd-faq-item p {
+  font-size: 15px;
+  color: #3b4246;
+  margin: 10px 0 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .skd-two-col,
+  .skd-three-grid,
+  .skd-four-grid,
+  .skd-two-grid,
+  .skd-cert-section,
+  .skd-certs-grid {
+    grid-template-columns: 1fr;
+  }
+}

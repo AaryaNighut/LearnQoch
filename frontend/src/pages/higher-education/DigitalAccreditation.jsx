@@ -1,7 +1,7 @@
-﻿import PagePlaceholder from '../../components/common/PagePlaceholder'
+import BlogPost from '../blog/BlogPost'
 
 function DigitalAccreditation() {
-  return <PagePlaceholder title="Digital Accreditation" />
+  return <BlogPost slug="digital-accreditation-management-software" />
 }
 
 export default DigitalAccreditation
