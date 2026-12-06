@@ -74,7 +74,7 @@ function Header() {
               <span className="lq-contact-box-phone">+918451901079</span>
             </button>
 
-            <Button href={SITE_INFO.loginUrl} variant="primary" size="sm">
+            <Button to="/login/" variant="primary" size="sm">
               Log In
             </Button>
 
@@ -138,7 +138,7 @@ function Header() {
             })}
 
             <div className="lq-mobile-actions">
-              <Button href={SITE_INFO.loginUrl} variant="primary">
+              <Button to="/login/" variant="primary" onClick={closeMobile}>
                 Log In
               </Button>
               <Button to="/try-for-free/" variant="green" onClick={closeMobile}>
